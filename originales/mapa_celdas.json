@@ -1,0 +1,142 @@
+[
+  {
+    "celda": 1,
+    "titulo": "IMPORTACIÓN DE BIBLIOTECAS Y CARGA DE DATOS"
+  },
+  {
+    "celda": 2,
+    "titulo": "INSPECCIÓN DE LA ESTRUCTURA DEL DATASET"
+  },
+  {
+    "celda": 3,
+    "titulo": "VERIFICACIÓN DE LA CALIDAD DE LOS DATOS"
+  },
+  {
+    "celda": 4,
+    "titulo": "ELIMINACIÓN DE REGISTROS DUPLICADOS"
+  },
+  {
+    "celda": 5,
+    "titulo": "VERIFICACIÓN DE COLUMNAS Y VALORES"
+  },
+  {
+    "celda": 6,
+    "titulo": "VISUALIZACIÓN DE LA DISTRIBUCIÓN DE CLASES"
+  },
+  {
+    "celda": 7,
+    "titulo": "NORMALIZACIÓN DEL TEXTO"
+  },
+  {
+    "celda": 8,
+    "titulo": "COMPROBACIÓN DEL TEXTO PREPROCESADO"
+  },
+  {
+    "celda": 9,
+    "titulo": "CODIFICACIÓN NUMÉRICA DE LAS ETIQUETAS"
+  },
+  {
+    "celda": 10,
+    "titulo": "CONJUNTOS DE ENTRENAMIENTO Y PRUEBA"
+  },
+  {
+    "celda": 11,
+    "titulo": "TOKENIZACIÓN DE LOS MENSAJES"
+  },
+  {
+    "celda": 12,
+    "titulo": "CONVERSIÓN DEL TEXTO EN SECUENCIAS NUMÉRICAS"
+  },
+  {
+    "celda": 13,
+    "titulo": "ANÁLISIS DE LA LONGITUD DE LOS MENSAJES"
+  },
+  {
+    "celda": 14,
+    "titulo": "PADDING Y TRUNCAMIENTO DE SECUENCIAS"
+  },
+  {
+    "celda": 15,
+    "titulo": "PREPARACIÓN FINAL DE LAS ETIQUETAS"
+  },
+  {
+    "celda": 16,
+    "titulo": "FUNCIÓN DE PROCESAMIENTO MEDIANTE PLN"
+  },
+  {
+    "celda": 17,
+    "titulo": "PRUEBA DEL PROCESAMIENTO DE UN MENSAJE"
+  },
+  {
+    "celda": 18,
+    "titulo": "BIBLIOTECAS Y CONFIGURACIÓN"
+  },
+  {
+    "celda": 19,
+    "titulo": "LIMPIEZA Y PREPARACIÓN DE LOS DATOS"
+  },
+  {
+    "celda": 20,
+    "titulo": "DIVISIÓN Y TRANSFORMACIÓN TF-IDF"
+  },
+  {
+    "celda": 21,
+    "titulo": "ENTRENAMIENTO DE NAIVE BAYES"
+  },
+  {
+    "celda": 22,
+    "titulo": "ENTRENAMIENTO DE LA RED NEURONAL MLP"
+  },
+  {
+    "celda": 23,
+    "titulo": "PREDICCIONES SOBRE LOS DATOS DE PRUEBA"
+  },
+  {
+    "celda": 24,
+    "titulo": "IMPORTACIÓN DE  BIBLIOTECAS Y MÉTRICAS"
+  },
+  {
+    "celda": 25,
+    "titulo": "CÁLCULO DE ACCURACY, PRECISION Y RECALL"
+  },
+  {
+    "celda": 26,
+    "titulo": "VISUALIZACIÓN COMPARATIVA DE LOS MODELOS"
+  },
+  {
+    "celda": 27,
+    "titulo": "VISUALIZACIÓN DE LA EVOLUCION DE LA RED NEURONAL"
+  },
+  {
+    "celda": 28,
+    "titulo": "GENERACIÓN Y COMPARACIÓN DE MATRICES DE CONFUSIÓN"
+  },
+  {
+    "celda": 29,
+    "titulo": "FUNCIÓN DE CLASIFICACIÓN Y PRUEBA CON MENSAJES NUEVOS"
+  },
+  {
+    "celda": 30,
+    "titulo": "INSTALACIÓN E IMPORTACIÓN DE GRADIO"
+  },
+  {
+    "celda": 31,
+    "titulo": "TABLA COMPARATIVA DE LOS MODELOS"
+  },
+  {
+    "celda": 32,
+    "titulo": "GRÁFICO COMPARATIVO PARA LA INTERFAZ"
+  },
+  {
+    "celda": 33,
+    "titulo": "FUNCIÓN DE ANÁLISIS COMPARATIVO"
+  },
+  {
+    "celda": 34,
+    "titulo": "CONSTRUCCIÓN DE LA INTERFAZ CON GRADIO"
+  },
+  {
+    "celda": 35,
+    "titulo": "INICIO DE LA INTERFAZ GRÁFICA"
+  }
+]

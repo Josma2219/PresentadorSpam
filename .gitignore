@@ -1,0 +1,44 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Caché y archivos compilados de Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Resultados generados y modelos entrenados
+resultados/
+*.joblib
+*.pkl
+*.pickle
+
+# Archivos temporales y registros
+*.log
+*.tmp
+*.bak
+~$*
+
+# Configuración privada
+.env
+.env.*
+!.env.example
+instance/
+
+# Configuración local de editores
+.vscode/
+.idea/
+
+# Caché de notebooks
+.ipynb_checkpoints/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini

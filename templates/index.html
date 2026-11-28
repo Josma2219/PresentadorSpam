@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>De las palabras a la predicción · UIA</title>
+<link rel="stylesheet" href="{{ url_for('static',filename='vendor/bootstrap.min.css') }}">
+<link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="/" aria-label="Volver a la portada"><img src="{{ url_for('static',filename='img/uia-negro.png') }}" alt="Universidad Internacional de las Américas"><span>INGENIERÍA INFORMÁTICA<br><strong>Inteligencia Artificial Aplicada</strong></span></a><span class="course-tag">GRUPO 04 <span class="dot"></span> EXPERIMENTO INTERACTIVO</span></header>
+<main id="cover">
+ <section class="hero">
+  <div class="hero-copy"><p class="eyebrow">PROCESAMIENTO DE LENGUAJE NATURAL</p><h1>De las palabras<br>a la <span>predicción.</span></h1><p class="lead">Cómo aprende un modelo a reconocer el spam.<br>Un recorrido por los datos, el código y los resultados.</p>
+   <div class="hero-actions"><button class="btn btn-gold btn-lg" id="start">Iniciar análisis <span>↗</span></button><button class="btn btn-outline-dark btn-lg" id="saved">Mostrar última ejecución</button></div>
+   <div class="included"><span class="dot"></span> Dataset previamente incluido en el proyecto · SMS Spam Collection + ampliación en español</div>
+   <p id="cover-error" class="error" role="alert"></p>
+  </div>
+  <div class="hero-visual" aria-hidden="true"><div class="visual-label">EL EXPERIMENTO</div><div class="message-bubble">Congratulations! You have won a free prize.</div><div class="flow-stem"></div><div class="visual-process">PLN <span>→</span> TF-IDF <span>→</span> APRENDIZAJE</div><div class="visual-predictions"><div><small>CLASIFICADOR TRADICIONAL</small><strong>Naive Bayes</strong></div><div><small>RED NEURONAL</small><strong>MLP · 32 / 16</strong></div></div><p class="visual-footer">Dos enfoques. Una misma pregunta.</p></div>
+ </section>
+ <section class="team-strip"><div><p class="eyebrow">EQUIPO DE INVESTIGACIÓN</p><h2>Proyecto · Grupo 4</h2></div><div class="team-names">José David Ramírez Cespedes<br>Maria Fernanda Hernández Reyes<br>Eduardo Josue Montoya Acuña</div><div class="professor"><small>PROFESOR</small><p>Bairon Josue Pérez Cerdas</p><small>Universidad Internacional de las Américas</small></div></section>
+ <footer>Clasificación de mensajes legítimos y spam · Python + Flask · Presentación académica</footer>
+</main>
+<main id="presentation" hidden>
+ <aside class="step-sidebar"><div class="sidebar-heading">EL RECORRIDO <span id="step-count">01 / 10</span></div><nav aria-label="Etapas del experimento">{% for title in steps %}<button class="step-link" data-step="{{ loop.index0 }}" disabled><span class="step-number">{{ '%02d' % loop.index }}</span><span>{{ title }}</span><span class="step-check"></span></button>{% endfor %}</nav><div class="sidebar-foot"><span class="dot"></span> <span id="mode-label">Ejecución real</span><p id="run-date"></p><button id="home" class="text-button">← Volver a la portada</button></div></aside>
+ <section class="stage-shell">
+  <div class="present-toolbar"><div id="activity" role="status" aria-live="polite">Preparando el recorrido…</div><div class="toolbar-actions"><label class="auto-control"><input type="checkbox" id="auto" checked> Avance automático</label><button id="pause" class="btn btn-sm btn-outline-dark">Pausar avance</button><button id="fullscreen" class="btn btn-sm btn-outline-dark" title="Pantalla completa">⛶</button></div></div>
+  <div class="progress-track"><div id="progress"></div></div>
+  <div class="stage-heading"><p id="stage-kicker" class="eyebrow">ETAPA 01 · DATOS</p><h1 id="stage-title">Conocer los datos</h1><p id="stage-description"></p></div>
+  <div class="stage-layout"><article class="results-panel"><div class="panel-heading"><span>RESULTADO DE LA ETAPA</span><span id="result-status" class="tag">En ejecución</span></div><div id="stage-results" aria-live="polite"></div></article><aside class="code-panel"><div class="panel-heading"><span>EL CÓDIGO QUE LO HACE POSIBLE</span><button class="text-button" id="toggle-code" aria-expanded="true">Ocultar</button></div><div id="cell-reference" class="cell-reference"></div><div id="code-content"></div><p class="code-caption">Código Python ejecutado por esta versión local. La nota superior indica las celdas equivalentes del Colab actualizado.</p></aside></div>
+  <div class="stage-bottom"><button id="back" class="btn btn-outline-dark" disabled>← Anterior</button><p id="navigation-hint">Los resultados aparecerán al terminar la operación.</p><button id="next" class="btn btn-gold" disabled>Continuar →</button></div>
+  <div id="stage-error" class="error" role="alert"></div>
+ </section>
+</main>
+<script src="{{ url_for('static',filename='app.js') }}"></script>
+</body></html>

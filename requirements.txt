@@ -1,0 +1,8 @@
+Flask>=3.1,<4
+pandas>=2.3.3,<4
+numpy>=2.3,<3
+scikit-learn>=1.8,<2
+matplotlib>=3.10.7,<4
+joblib>=1.5,<2
+threadpoolctl>=3.6,<4
+Pygments>=2.19,<3

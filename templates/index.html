@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>De las palabras a la predicción · UIA</title>
 <link rel="stylesheet" href="{{ url_for('static',filename='vendor/bootstrap.min.css') }}">
-<link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}">
+<link rel="stylesheet" href="{{ url_for('static',filename='style.css',v='visual-20261202') }}">
 </head>
 <body>
 <header class="topbar"><a class="brand" href="/" aria-label="Volver a la portada"><img src="{{ url_for('static',filename='img/uia-negro.png') }}" alt="Universidad Internacional de las Américas"><span>INGENIERÍA INFORMÁTICA<br><strong>Inteligencia Artificial Aplicada</strong></span></a><span class="course-tag">GRUPO 04 <span class="dot"></span> EXPERIMENTO INTERACTIVO</span></header>
@@ -15,9 +15,9 @@
    <div class="included"><span class="dot"></span> Dataset previamente incluido en el proyecto · SMS Spam Collection + ampliación en español</div>
    <p id="cover-error" class="error" role="alert"></p>
   </div>
-  <div class="hero-visual" aria-hidden="true"><div class="visual-label">EL EXPERIMENTO</div><div class="message-bubble">Congratulations! You have won a free prize.</div><div class="flow-stem"></div><div class="visual-process">PLN <span>→</span> TF-IDF <span>→</span> APRENDIZAJE</div><div class="visual-predictions"><div><small>CLASIFICADOR TRADICIONAL</small><strong>Naive Bayes</strong></div><div><small>RED NEURONAL</small><strong>MLP · 32 / 16</strong></div></div><p class="visual-footer">Dos enfoques. Una misma pregunta.</p></div>
+  <div class="hero-visual" aria-hidden="true"><div class="visual-orbit"></div><div class="visual-topline"><div class="visual-label">EL EXPERIMENTO</div><span class="visual-chip">DEL TEXTO AL MODELO</span></div><div class="visual-message-label"><span>01</span> MENSAJE DE ENTRADA</div><div class="message-bubble">Congratulations! You have won a free prize.</div><div class="flow-stem"></div><div class="visual-process"><b>PLN</b><span>→</span><b>TF-IDF</b><span>→</span><b>APRENDIZAJE</b></div><div class="visual-models-label"><span>02</span> DOS ENFOQUES DE CLASIFICACIÓN</div><div class="visual-predictions"><div><span class="model-symbol">NB</span><small>CLASIFICADOR TRADICIONAL</small><strong>Naive Bayes</strong></div><div><span class="model-symbol">MLP</span><small>RED NEURONAL</small><strong>MLP · 32 / 16</strong></div></div><p class="visual-footer">Dos enfoques. Una misma pregunta.</p></div>
  </section>
- <section class="team-strip"><div><p class="eyebrow">EQUIPO DE INVESTIGACIÓN</p><h2>Proyecto · Grupo 4</h2></div><div class="team-names">José David Ramírez Cespedes<br>Maria Fernanda Hernández Reyes<br>Eduardo Josue Montoya Acuña</div><div class="professor"><small>PROFESOR</small><p>Bairon Josue Pérez Cerdas</p><small>Universidad Internacional de las Américas</small></div></section>
+ <section class="team-strip"><div><p class="eyebrow">EQUIPO DE INVESTIGACIÓN</p><h2>Proyecto · Grupo 4</h2></div><div class="team-names"><div class="team-person"><span class="initials" aria-hidden="true">JR</span>José David Ramírez Cespedes</div><div class="team-person"><span class="initials" aria-hidden="true">MH</span>Maria Fernanda Hernández Reyes</div><div class="team-person"><span class="initials" aria-hidden="true">EM</span>Eduardo Josue Montoya Acuña</div></div><div class="professor"><small>PROFESOR</small><p>Bairon Josue Pérez Cerdas</p><small>Universidad Internacional de las Américas</small></div></section>
  <footer>Clasificación de mensajes legítimos y spam · Python + Flask · Presentación académica</footer>
 </main>
 <main id="presentation" hidden>
@@ -31,5 +31,5 @@
   <div id="stage-error" class="error" role="alert"></div>
  </section>
 </main>
-<script src="{{ url_for('static',filename='app.js') }}"></script>
+<script src="{{ url_for('static',filename='app.js',v='visual-20261202') }}"></script>
 </body></html>
